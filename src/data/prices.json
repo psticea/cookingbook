@@ -972,6 +972,20 @@
       "category": "Fruits and Vegetables",
       "unit_type": "mass",
       "price_per_1000": 40
+    },
+    "chorizo": {
+      "id": 239,
+      "name": "Chorizo",
+      "category": "Proteins",
+      "unit_type": "mass",
+      "price_per_1000": 65
+    },
+    "cajun_seasoning": {
+      "id": 240,
+      "name": "Cajun seasoning",
+      "category": "Spices & Seasonings",
+      "unit_type": "mass",
+      "price_per_1000": 60
     }
   }
 }

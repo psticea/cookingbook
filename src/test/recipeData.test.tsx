@@ -11,7 +11,7 @@ describe('useRecipeData', () => {
       expect(result.current.loading).toBe(false);
     });
     
-    expect(result.current.recipes).toHaveLength(37);
+    expect(result.current.recipes).toHaveLength(38);
     expect(result.current.error).toBeNull();
   });
 

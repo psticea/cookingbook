@@ -1,0 +1,137 @@
+{
+  "id": "chicken-chorizo-jambalaya",
+  "category": "main-courses",
+  "image": "images/main-courses/chicken-chorizo-jambalaya.jpg",
+  "title": {
+    "ro": "Jambalaya cu Pui și Chorizo",
+    "en": "Chicken & Chorizo Jambalaya"
+  },
+  "prepTime": 55,
+  "servings": 4,
+  "effortLevel": "easy",
+  "ingredients": [
+    {
+      "name": {
+        "ro": "ulei de măsline",
+        "en": "olive oil"
+      },
+      "quantity": 1,
+      "unit": { "ro": "lingură", "en": "Tbsp" },
+      "ingredientId": 101
+    },
+    {
+      "name": {
+        "ro": "piept de pui (2 bucăți), tăiat bucăți",
+        "en": "chicken breasts (2), chopped"
+      },
+      "quantity": 350,
+      "unit": { "ro": "g", "en": "g" },
+      "ingredientId": 149
+    },
+    {
+      "name": {
+        "ro": "ceapă, tăiată cubulețe",
+        "en": "onion, diced"
+      },
+      "quantity": 1,
+      "unit": { "ro": "buc", "en": "pcs" },
+      "ingredientId": 108
+    },
+    {
+      "name": {
+        "ro": "ardei roșu, tăiat fâșii subțiri",
+        "en": "red bell pepper, thinly sliced"
+      },
+      "quantity": 1,
+      "unit": { "ro": "buc", "en": "pcs" },
+      "ingredientId": 178
+    },
+    {
+      "name": {
+        "ro": "usturoi, zdrobit",
+        "en": "garlic, crushed"
+      },
+      "quantity": 2,
+      "unit": { "ro": "căței", "en": "cloves" },
+      "ingredientId": 104
+    },
+    {
+      "name": {
+        "ro": "chorizo, feliat",
+        "en": "chorizo, sliced"
+      },
+      "quantity": 75,
+      "unit": { "ro": "g", "en": "g" },
+      "ingredientId": 239
+    },
+    {
+      "name": {
+        "ro": "condiment Cajun",
+        "en": "Cajun seasoning"
+      },
+      "quantity": 1,
+      "unit": { "ro": "lingură", "en": "Tbsp" },
+      "ingredientId": 240
+    },
+    {
+      "name": {
+        "ro": "orez cu bob lung",
+        "en": "long grain rice"
+      },
+      "quantity": 250,
+      "unit": { "ro": "g", "en": "g" },
+      "ingredientId": 121
+    },
+    {
+      "name": {
+        "ro": "roșii decojite la conservă",
+        "en": "canned plum tomatoes"
+      },
+      "quantity": 400,
+      "unit": { "ro": "g", "en": "g" },
+      "ingredientId": 208
+    },
+    {
+      "name": {
+        "ro": "supă de pui",
+        "en": "chicken stock"
+      },
+      "quantity": 350,
+      "unit": { "ro": "ml", "en": "ml" },
+      "ingredientId": 151
+    }
+  ],
+  "instructions": {
+    "ro": [
+      "Încinge uleiul la foc mediu-mare într-o tigaie mare, cu capac. Rumenește puiul 5–8 min, până se aurește. Scoate-l pe o farfurie.",
+      "În aceeași tigaie, călește ceapa 3–4 min, până se înmoaie.",
+      "Adaugă ardeiul, usturoiul, chorizo și condimentul Cajun. Gătește încă 5 min.",
+      "Pune puiul înapoi, apoi adaugă orezul, roșiile și supa. Amestecă și sparge roșiile cu lingura.",
+      "Acoperă cu capac și fierbe la foc mediu 20–25 min, până orezul e moale și a absorbit lichidul."
+    ],
+    "en": [
+      "Heat the oil over medium-high heat in a large frying pan with a lid. Brown the chicken for 5–8 min, until golden. Transfer it to a plate.",
+      "In the same pan, cook the onion for 3–4 min, until soft.",
+      "Add the bell pepper, garlic, chorizo and Cajun seasoning. Cook for 5 min more.",
+      "Return the chicken to the pan, then add the rice, tomatoes and stock. Stir and break up the tomatoes with the spoon.",
+      "Cover and simmer over medium heat for 20–25 min, until the rice is tender and has absorbed the liquid."
+    ]
+  },
+  "personalNotes": {
+    "ro": "Orez cu pui, chorizo, ardei și roșii, gătit într-o singură tigaie. Carnea, orezul și legumele sunt împreună, deci nu mai trebuie gătită o garnitură. Timp: ~55 de minute (10 pregătire, 45 gătire). 4 porții; pentru o seară, setează 3 porții.\n\nSfaturi:\n• Pentru copii: condimentul Cajun conține de obicei piper cayenne și poate fi iute. Pune doar jumătate de lingură sau înlocuiește-l cu un amestec de boia dulce, usturoi granulat, oregano și cimbru.\n• Chorizo: se găsește feliat sau ca baton la Lidl, Kaufland și Mega Image.\n• Pulpele de pui dezosate merg la fel de bine și rămân mai suculente.\n• Dacă orezul s-a înmuiat, dar mai e lichid, lasă tigaia descoperită 2–3 min.\n\nSursă: BBC Good Food (Good Food team)\nhttps://www.bbcgoodfood.com/recipes/chicken-chorizo-jambalaya",
+    "en": "Rice with chicken, chorizo, bell pepper and tomatoes, cooked in one pan. The meat, rice and vegetables cook together, so there is no side dish to make. Time: ~55 minutes (10 prep, 45 cooking). 4 servings; for one evening, set it to 3 servings.\n\nTips:\n• For kids: Cajun seasoning usually contains cayenne and can be hot. Use only half a tablespoon, or replace it with a mix of sweet paprika, granulated garlic, oregano and thyme.\n• Chorizo: sold sliced or as a whole sausage at Lidl, Kaufland and Mega Image.\n• Boneless chicken thighs work just as well and stay juicier.\n• If the rice is tender but there is still liquid, leave the pan uncovered for 2–3 min.\n\nSource: BBC Good Food (Good Food team)\nhttps://www.bbcgoodfood.com/recipes/chicken-chorizo-jambalaya"
+  },
+  "keywords": [
+    "easy",
+    "chicken",
+    "pan-fry",
+    "boiling",
+    "sausage",
+    "onion",
+    "garlic",
+    "peppers",
+    "tomatoes",
+    "rice"
+  ],
+  "dateAdded": "2026-11-28"
+}
