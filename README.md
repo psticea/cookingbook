@@ -20,6 +20,7 @@ This is a React-based recipe website built with TypeScript and Vite, offering a 
 - **Cooking Basics**: Dedicated page with fundamental cooking techniques and tips
 - **Recipe Images**: All recipes include 1200x800px images
 - **About Page**: Dedicated page with information about the site and Giscus-powered comments
+- **Trusted Sources**: Page listing the recipe websites the site's recipes are adapted from, linked from the side menu and footer
 - **Hosted on GitHub Pages**
 
 ## Tech Stack

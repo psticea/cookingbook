@@ -7,6 +7,7 @@ const FOOTER_LINKS = [
   { to: '/about', labelKey: 'about' },
   { to: '/cooking-basics', labelKey: 'cookingBasics' },
   { to: '/prices', labelKey: 'ingredientPrices' },
+  { to: '/trusted-sources', labelKey: 'trustedSources' },
 ] as const;
 
 /** Footer — wordmark, subtitle and underlined links (preferences live in the side menu). */

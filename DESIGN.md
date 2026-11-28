@@ -261,7 +261,7 @@ Colours live as CSS custom properties (RGB channels) on `:root` (light) and `.da
 Loaded from Google Fonts: `family=Archivo:wdth,wght@62..125,100..900&display=swap`.
 
 ### Hierarchy
-- **Display** (300, wdth 116, `clamp(2rem, 1.25rem + 3.4vw, 4.25rem)`, lh 1.02, ls −0.028em; ≥1100px: `clamp(3rem, 1rem + 4.4vw, 5.5rem)`, lh 0.98): the homepage greeting and top-level page titles (About, Cooking Basics, Prices, recipe title on desktop). One per page.
+- **Display** (300, wdth 116, `clamp(2rem, 1.25rem + 3.4vw, 4.25rem)`, lh 1.02, ls −0.028em; ≥1100px: `clamp(3rem, 1rem + 4.4vw, 5.5rem)`, lh 0.98): the homepage greeting and top-level page titles (About, Cooking Basics, Prices, Trusted Sources, recipe title on desktop). One per page.
 - **Headline** (400, wdth 112, 1.5rem → 1.875rem ≥768px → 2.125rem ≥1100px, lh 1.1, ls −0.018em): category "room" titles, recipe title on mobile, major section titles on content pages.
 - **Title** (400, wdth 116, 1.25rem, lh 1.2): side-menu heading, empty-state heading (1.375rem, wdth 112), sub-sections on content pages.
 - **Section label** (600, wdth 110, 1.0625rem): side-menu section heads (Filters, Categories, More, Preferences), panel headings.
@@ -287,7 +287,7 @@ Large-text preference scales the root to 120% (`html[data-text="large"]`), so ev
 - **Rooms (category sections):** heading row (China Marker frame number "01", title, count; baseline aligned, 10px gap), 14px to the grid; 52px between rooms (72px ≥768px). Scroll targets offset by header + control strip height.
 - **Control strip:** sticky under the header, one row, min 52px tall, wraps only when it must; gains a Hairline underline when stuck.
 - **Opening (homepage):** the greeting alone (no subtitle or tagline), then today's featured print full-bleed at 3:2 on mobile; ≥1100px a 5fr / 7fr split with the greeting and featured label on the left, a 16:9 print on the right. Hidden while searching or filtering so results come first.
-- **Content pages** (About, Cooking Basics, Prices): single reading column, max 720px (65–70ch), starting with a Display title; tables may widen to 960px.
+- **Content pages** (About, Cooking Basics, Prices, Trusted Sources): single reading column, max 720px (65–70ch), starting with a Display title; tables may widen to 960px.
 - **Recipe page:** compact by rule — the reader wants the ingredients fast. Hero print full-bleed on mobile at 3:2, then the title (no category label) 12px below, the fact box 12px below that, and the tabs 8px after; on a 390 × 844 phone the first ingredient rows are visible without scrolling. ≥1100px a two-column layout — print left (7fr), title + fact box right (5fr) — with ingredients/instructions below in a 720px reading column and notes beside them.
 - **Footer:** 96px above it, a single Hairline, the wordmark and underlined links.
 - **Spacing rhythm:** 4 / 8 / 12 / 16 / 24 / 32 / 48 / 72px. Inside labels use 2–10px; between blocks 16–24px; between sections 48–72px.
@@ -353,7 +353,7 @@ Precise and nearly square. Prints use a 2px radius (a trimmed photographic print
 ### Navigation
 - **Header:** wordmark left (scrolls to top on the homepage, links home elsewhere), search, and a menu button ("Meniu" label ≥768px + two-line icon) with the filter-count badge.
 - **Side menu:** a Paper sheet sliding in from the right (80% of the screen width, capped at 420px: `min(420px, 80vw)`; 520ms), Scrim backdrop, 56px head with Title "Meniu" and a close button. Sections separated by Hairlines: Filters (chips), Categories (44px thumbnail + name + count rows, 56px tall; empty categories disabled), More (48px link rows with a → that nudges 3px on hover), Preferences (segmented controls). Escape, backdrop click and the close button close it; the page behind is inert and scroll-locked; focus returns to the trigger.
-- **Footer:** wordmark, then About / Cooking Basics / Ingredient Prices as underlined text links. No tagline.
+- **Footer:** wordmark, then About / Cooking Basics / Ingredient Prices / Trusted Sources as underlined text links. No tagline.
 
 ### Badge
 - 20px China Marker pill with On-Marker Small text (650, tabular). Only for the number of active filters.

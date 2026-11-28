@@ -10,6 +10,7 @@ const RecipePage = lazy(() => import('./pages/RecipePage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
 const CookingBasicsPage = lazy(() => import('./pages/CookingBasicsPage'));
 const PricesPage = lazy(() => import('./pages/PricesPage'));
+const TrustedSourcesPage = lazy(() => import('./pages/TrustedSourcesPage'));
 
 // Loading fallback component
 const LoadingFallback: React.FC = () => (
@@ -32,6 +33,7 @@ function App() {
                   <Route path="/about" element={<AboutPage />} />
                   <Route path="/cooking-basics" element={<CookingBasicsPage />} />
                   <Route path="/prices" element={<PricesPage />} />
+                  <Route path="/trusted-sources" element={<TrustedSourcesPage />} />
                 </Routes>
               </Suspense>
             </div>

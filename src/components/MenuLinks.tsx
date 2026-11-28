@@ -12,6 +12,7 @@ interface MenuLinksProps {
 export const MENU_LINKS = [
   { to: '/cooking-basics', labelKey: 'cookingBasics' },
   { to: '/prices', labelKey: 'ingredientPrices' },
+  { to: '/trusted-sources', labelKey: 'trustedSources' },
   { to: '/about', labelKey: 'about' },
 ] as const;
 

@@ -7,6 +7,7 @@ import { ThemeProvider } from '../hooks/useTheme';
 import HomePage from '../pages/HomePage';
 import AboutPage from '../pages/AboutPage';
 import CookingBasicsPage from '../pages/CookingBasicsPage';
+import TrustedSourcesPage from '../pages/TrustedSourcesPage';
 import RecipePage from '../pages/RecipePage';
 
 // Wrapper component for tests
@@ -69,6 +70,25 @@ describe('App Routing', () => {
     // "Bazele Gătitului" appears in multiple places (menu links and page heading)
     const headings = await screen.findAllByText('Bazele Gătitului');
     expect(headings.length).toBeGreaterThan(0);
+  });
+
+  it('renders trusted sources page with external links that open safely', async () => {
+    render(
+      <TestWrapper>
+        <MemoryRouter initialEntries={['/trusted-sources']}>
+          <Routes>
+            <Route path="/trusted-sources" element={<TrustedSourcesPage />} />
+          </Routes>
+        </MemoryRouter>
+      </TestWrapper>
+    );
+
+    expect(await screen.findByRole('heading', { level: 1, name: 'Surse de Încredere' })).toBeDefined();
+    expect(screen.getAllByRole('heading', { level: 2 })).toHaveLength(8);
+    const link = screen.getByRole('link', { name: 'recipetineats.com' });
+    expect(link.getAttribute('href')).toBe('https://www.recipetineats.com/');
+    expect(link.getAttribute('target')).toBe('_blank');
+    expect(link.getAttribute('rel')).toBe('noopener noreferrer');
   });
 
   it('renders recipe page with valid recipe ID', async () => {
